@@ -18,51 +18,63 @@ Me aseguro de que el software haga lo que promete. Construyo revisiones automát
 
 <sub>Se actualiza todos los días con una GitHub Action a partir de mis datos públicos de GitHub. Cada tarjeta es un enlace.</sub>
 
-<a href="https://github.com/criguex?tab=repositories"><picture>
+<a href="https://github.com/criguex?tab=repositories">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/overview-compact-dark-es.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/overview-compact-light-es.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/overview-wide-dark-es.svg">
   <img src="assets/cards/overview-wide-light-es.svg" alt="Resumen: en GitHub desde abril de 2020, contribuciones, commits, pull requests, repos y racha. Abre mis repositorios" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex"><picture>
+<a href="https://github.com/criguex">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/activity-compact-dark-es.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/activity-compact-light-es.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-wide-dark-es.svg">
   <img src="assets/cards/activity-wide-light-es.svg" alt="Actividad: contribuciones por semana de las últimas 26 semanas y lenguajes en los repos públicos. Abre mi perfil" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex/war-paradigm"><picture>
+<a href="https://github.com/criguex/war-paradigm">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/focus-compact-dark-es.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/focus-compact-light-es.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/focus-wide-dark-es.svg">
   <img src="assets/cards/focus-wide-light-es.svg" alt="Foco: temas de pruebas, proyectos científicos y cursos en curso. Abre el repositorio de WAR Paradigm" width="100%">
-</picture></a>
+</picture>
+</a>
 
 <sub>Ciencia: [scientific-qa-evidence](https://github.com/criguex/scientific-qa-evidence) · [predictor-debugger](https://github.com/criguex/predictor-debugger) · [war-paradigm](https://github.com/criguex/war-paradigm) · Curso: [Kubernetes: De Cero a Capitán](https://github.com/edwinbermudez91/Fundamentos-Kubernetes)</sub>
 
 ### Gratis y de código abierto
 
-<a href="https://github.com/criguex/explain-in-3d"><picture>
+<a href="https://github.com/criguex/explain-in-3d">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-explain-in-3d-compact-dark-es.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/oss-explain-in-3d-compact-light-es.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-explain-in-3d-wide-dark-es.svg">
   <img src="assets/cards/oss-explain-in-3d-wide-light-es.svg" alt="explain-in-3d: Skill de Claude Code: explica cualquier proceso como un mundo 3D navegable" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex/war-paradigm"><picture>
+<a href="https://github.com/criguex/war-paradigm">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-war-paradigm-compact-dark-es.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/oss-war-paradigm-compact-light-es.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-war-paradigm-wide-dark-es.svg">
   <img src="assets/cards/oss-war-paradigm-wide-light-es.svg" alt="war-paradigm: Prueba al que prueba: experimentos con mutantes que puedes correr" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex/qa-automation-course"><picture>
+<a href="https://github.com/criguex/qa-automation-course">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-qa-automation-course-compact-dark-es.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/oss-qa-automation-course-compact-light-es.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-qa-automation-course-wide-dark-es.svg">
   <img src="assets/cards/oss-qa-automation-course-wide-light-es.svg" alt="qa-automation-course: Curso interactivo y gratis de automatización QA en español" width="100%">
-</picture></a>
+</picture>
+</a>
 
 <p align="center">
   <img src="assets/so-era-badge-es.svg" alt="Insignia de sobreviviente de la era Stack Overflow" width="200"/>

@@ -18,51 +18,63 @@ I make sure software does what it promises. I build automated checks that use an
 
 <sub>Refreshed every day by a GitHub Action from my public GitHub data. Every card is a link.</sub>
 
-<a href="https://github.com/criguex?tab=repositories"><picture>
+<a href="https://github.com/criguex?tab=repositories">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/overview-compact-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/overview-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/overview-wide-dark.svg">
   <img src="assets/cards/overview-wide-light.svg" alt="Overview: on GitHub since April 2020, contributions, commits, pull requests, repos and streak. Opens my repositories" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex"><picture>
+<a href="https://github.com/criguex">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/activity-compact-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/activity-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-wide-dark.svg">
   <img src="assets/cards/activity-wide-light.svg" alt="Activity: contributions per week for the last 26 weeks and languages in public repos. Opens my profile" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex/war-paradigm"><picture>
+<a href="https://github.com/criguex/war-paradigm">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/focus-compact-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/focus-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/focus-wide-dark.svg">
   <img src="assets/cards/focus-wide-light.svg" alt="Focus: testing topics, science projects and courses in progress. Opens the WAR Paradigm repository" width="100%">
-</picture></a>
+</picture>
+</a>
 
 <sub>Science: [scientific-qa-evidence](https://github.com/criguex/scientific-qa-evidence) · [predictor-debugger](https://github.com/criguex/predictor-debugger) · [war-paradigm](https://github.com/criguex/war-paradigm) · Course: [Kubernetes: De Cero a Capitán](https://github.com/edwinbermudez91/Fundamentos-Kubernetes)</sub>
 
 ### Free & open source
 
-<a href="https://github.com/criguex/explain-in-3d"><picture>
+<a href="https://github.com/criguex/explain-in-3d">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-explain-in-3d-compact-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/oss-explain-in-3d-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-explain-in-3d-wide-dark.svg">
   <img src="assets/cards/oss-explain-in-3d-wide-light.svg" alt="explain-in-3d: Claude Code skill: explain any process as a navigable 3D world" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex/war-paradigm"><picture>
+<a href="https://github.com/criguex/war-paradigm">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-war-paradigm-compact-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/oss-war-paradigm-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-war-paradigm-wide-dark.svg">
   <img src="assets/cards/oss-war-paradigm-wide-light.svg" alt="war-paradigm: Test the tester: mutation experiments you can run" width="100%">
-</picture></a>
+</picture>
+</a>
 
-<a href="https://github.com/criguex/qa-automation-course"><picture>
+<a href="https://github.com/criguex/qa-automation-course">
+<picture>
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-qa-automation-course-compact-dark.svg">
   <source media="(max-width: 700px)" srcset="assets/cards/oss-qa-automation-course-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-qa-automation-course-wide-dark.svg">
   <img src="assets/cards/oss-qa-automation-course-wide-light.svg" alt="qa-automation-course: Free interactive QA automation course (ES)" width="100%">
-</picture></a>
+</picture>
+</a>
 
 <p align="center">
   <img src="assets/so-era-badge.svg" alt="Stack Overflow era survivor badge" width="200"/>
