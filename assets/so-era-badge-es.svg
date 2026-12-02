@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" role="img" aria-label="Sobreviviente de la era Stack Overflow: insignia autootorgada para criguex, sin relación con Stack Overflow ni avalada por ellos.">
+  <style>
+    .wob{transform-box:fill-box;transform-origin:0% 100%;animation:wob 3.2s ease-in-out infinite}
+    .wob2{transform-box:fill-box;transform-origin:0% 100%;animation:wob 3.2s ease-in-out .25s infinite}
+    @keyframes wob{0%,100%{transform:rotate(0)}50%{transform:rotate(6deg)}}
+    .drop{animation:drop 2.4s ease-in infinite}
+    .drop2{animation:drop 2.4s ease-in 1.2s infinite}
+    @keyframes drop{0%{transform:translateY(-6px);opacity:0}20%{opacity:.6}100%{transform:translateY(22px);opacity:0}}
+    .spin{transform-origin:210px 210px;animation:spin 60s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion:reduce){.wob,.wob2,.drop,.drop2,.spin{animation:none}}
+  </style>
+  <defs>
+    <path id="top" d="M62 210 A148 148 0 0 1 358 210"/>
+    <path id="bottom" d="M50 210 A160 160 0 0 0 370 210"/>
+    <radialGradient id="glow" cx="50%" cy="42%" r="62%">
+      <stop offset="0" stop-color="#0F2C42"/>
+      <stop offset="1" stop-color="#071B2B"/>
+    </radialGradient>
+  </defs>
+
+  <!-- sello -->
+  <circle cx="210" cy="210" r="204" fill="#214456"/>
+  <circle cx="210" cy="210" r="196" fill="#071B2B"/>
+  <circle cx="210" cy="210" r="188" fill="none" stroke="#F48024" stroke-width="5"/>
+  <circle cx="210" cy="210" r="128" fill="url(#glow)" stroke="#214456" stroke-width="2"/>
+  <circle class="spin" cx="210" cy="210" r="137" fill="none" stroke="#F48024" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 7"/>
+
+  <!-- texto curvo en la banda exterior -->
+  <text font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="23" letter-spacing="5" fill="#F4F7F5">
+    <textPath href="#top" startOffset="50%" text-anchor="middle">ERA STACK OVERFLOW</textPath>
+  </text>
+  <text font-family="Menlo, Consolas, monospace" font-weight="700" font-size="14" letter-spacing="2.5" fill="#F48024">
+    <textPath href="#bottom" startOffset="50%" text-anchor="middle">SOBREVIVIENTE · AUTOCERTIFICADO</textPath>
+  </text>
+  <circle cx="44" cy="210" r="4" fill="#F48024"/>
+  <circle cx="376" cy="210" r="4" fill="#F48024"/>
+
+  <!-- la pila que se desborda: bandeja, cuatro barras firmes y dos que se caen por la derecha -->
+  <g transform="translate(196 214)">
+    <path d="M-56 18 V42 H56 V18" fill="none" stroke="#8FA6B0" stroke-width="8" stroke-linecap="square"/>
+    <rect x="-40" y="22" width="80" height="9" rx="2" fill="#F48024"/>
+    <rect x="-40" y="8" width="80" height="9" rx="2" fill="#F48024" opacity=".88"/>
+    <rect x="-40" y="-6" width="80" height="9" rx="2" fill="#F48024" opacity=".76"/>
+    <rect x="-40" y="-20" width="80" height="9" rx="2" fill="#F48024" opacity=".64"/>
+    <g class="wob"><rect x="-30" y="-36" width="80" height="9" rx="2" fill="#F48024" opacity=".5" transform="rotate(16 50 -31)"/></g>
+    <g class="wob2"><rect x="-14" y="-52" width="80" height="9" rx="2" fill="#F48024" opacity=".36" transform="rotate(38 66 -47)"/></g>
+    <circle cx="76" cy="12" r="3.5" fill="#F48024" opacity=".45" class="drop"/>
+    <circle cx="82" cy="28" r="2.5" fill="#F48024" opacity=".3" class="drop2"/>
+  </g>
+
+  <!-- cinta con el usuario -->
+  <rect x="152" y="92" width="116" height="24" rx="5" fill="#F48024"/>
+  <text x="210" y="109" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="13" letter-spacing="2" fill="#071B2B">criguex</text>
+
+  <!-- leyenda -->
+  <text x="210" y="284" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="12" fill="#ABC0C8">copiar · pegar · entender</text>
+  <text x="210" y="302" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="12" fill="#55DFBD">✓ cerrada por duplicada</text>
+  <text x="210" y="318" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#8FA6B0">y salió a producción</text>
+</svg>

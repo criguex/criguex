@@ -29,6 +29,64 @@ THEMES = {
                   langs=["#0E9F7E", "#0B85A3", "#B7841F", "#D9544A", "#7C93A0", "#214456"]),
 }
 WIDTHS = {"wide": 1000, "compact": 480}
+LANGS = ("en", "es")
+MONTHS_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+TEXT = {
+    "en": {
+        "overview": "WAR PARADIGM · OVERVIEW", "activity": "WAR PARADIGM · ACTIVITY", "focus": "WAR PARADIGM · FOCUS",
+        "oss": "WAR PARADIGM · OPEN SOURCE", "synced": "synced {d}", "synced_gh": "synced {d} · GitHub Actions",
+        "contrib": "contributions · 12m", "contrib_sub": "every push, PR and review",
+        "commits": "commits · 12m", "commits_sub": "public and private",
+        "prs": "pull requests · 12m", "prs_sub": "opened", "repos": "public repos", "stars": "{n} stars",
+        "streak": "current streak", "streak_sub": "best {n} days", "peak": "weekly peak",
+        "peak_sub": "contributions, last 26 weeks", "since": "on GitHub since",
+        "since_sub": "{y} years, {m} months · respect the elders",
+        "gate": "activity gate · last push {d}", "gate_tail": " · test the tester, not just the code",
+        "never": "never", "runs": "runs per week", "peak_n": "peak {n}", "ago": "26 weeks ago",
+        "this_week": "this week", "langs": "languages · code in public repos", "other": "Other",
+        "lane_test": "testing · what I automate", "lane_sci": "science · what I verify",
+        "lane_learn": "learning · what I study", "weeks": "{d}/{t} weeks submitted · {m} merged",
+        "next": "NEXT",
+        "a_overview": "GitHub overview for {u}: on GitHub since {s}, {c} contributions in the last 12 months",
+        "a_activity": "Weekly contributions for the last 26 weeks and languages in public repos of {u}",
+        "a_focus": "Focus map for {u}: testing topics, science projects and courses",
+        "a_oss": "Free and open-source work by {u}, with the license of each repository",
+        "open": "open repo →", "a_item": "{r}: {l}. License {lic}. Opens the repository.",
+    },
+    "es": {
+        "overview": "WAR PARADIGM · RESUMEN", "activity": "WAR PARADIGM · ACTIVIDAD", "focus": "WAR PARADIGM · FOCO",
+        "oss": "WAR PARADIGM · CÓDIGO ABIERTO", "synced": "actualizado {d}",
+        "synced_gh": "actualizado {d} · GitHub Actions",
+        "contrib": "contribuciones · 12m", "contrib_sub": "cada push, PR y revisión",
+        "commits": "commits · 12m", "commits_sub": "públicos y privados",
+        "prs": "pull requests · 12m", "prs_sub": "abiertos", "repos": "repos públicos", "stars": "{n} estrellas",
+        "streak": "racha actual", "streak_sub": "mejor: {n} días", "peak": "pico semanal",
+        "peak_sub": "últimas 26 semanas", "since": "en GitHub desde",
+        "since_sub": "{y} años y {m} meses · respeten a los viejos",
+        "gate": "puerta de actividad · último push {d}", "gate_tail": " · prueba al que prueba, no solo el código",
+        "never": "nunca", "runs": "corridas por semana", "peak_n": "pico {n}", "ago": "hace 26 semanas",
+        "this_week": "esta semana", "langs": "lenguajes · código en repos públicos", "other": "Otros",
+        "lane_test": "pruebas · lo que automatizo", "lane_sci": "ciencia · lo que verifico",
+        "lane_learn": "aprendizaje · lo que estudio", "weeks": "{d}/{t} semanas entregadas · {m} aceptadas",
+        "next": "PRÓXIMO",
+        "a_overview": "Resumen de GitHub de {u}: en GitHub desde {s}, {c} contribuciones en los últimos 12 meses",
+        "a_activity": "Contribuciones por semana de las últimas 26 semanas y lenguajes en los repos públicos de {u}",
+        "a_focus": "Mapa de foco de {u}: temas de pruebas, proyectos científicos y cursos",
+        "a_oss": "Trabajo gratis y de código abierto de {u}, con la licencia de cada repositorio",
+        "open": "abrir repo →", "a_item": "{r}: {l}. Licencia {lic}. Abre el repositorio.",
+    },
+}
+
+
+def mon(d, lang, day=False):
+    """Fecha corta: 'Apr 2020' / 'abr 2020', o 'Dec 05' / '05 dic' con día."""
+    if lang == "es":
+        return f"{d.day:02d} {MONTHS_ES[d.month - 1]}" if day else f"{MONTHS_ES[d.month - 1]} {d.year}"
+    return f"{d:%b %d}" if day else f"{d:%b %Y}"
+
+
+def loc(item, key, lang):
+    return item.get(f"{key}_{lang}", item[key])
 MARKUP = {"HTML", "CSS", "SCSS", "Jupyter Notebook", "TeX"}
 TESTING_TOPICS = {"qa-automation", "test-automation", "playwright", "mutation-testing", "llm-evaluation",
                   "api-testing", "contract-testing", "e2e-testing", "sdet", "accessibility", "flaky-tests",
@@ -170,8 +228,9 @@ def collect():
 # ---------------------------------------------------------------- dibujo
 
 class Card:
-    def __init__(self, width, theme, label):
+    def __init__(self, width, theme, label, lang="en"):
         self.W, self.th, self.label, self.o, self.delay = width, THEMES[theme], label, [], 0
+        self.lang, self.T = lang, TEXT[lang]
         self.pad = 36 if width >= 700 else 20
 
     def step(self, ms=70):
@@ -240,18 +299,18 @@ def stat(c, x, y, w, h, label, value, sub, big=False):
     c.end()
 
 
-def overview(m, width, theme):
-    c = Card(width, theme, f"GitHub overview for {USER}: on GitHub since {m['since']:%B %Y}, "
-                           f"{m['contributions']} contributions in the last 12 months")
+def overview(m, width, theme, lang):
+    T = TEXT[lang]
+    c = Card(width, theme, T["a_overview"].format(u=USER, s=mon(m["since"], lang), c=m["contributions"]), lang)
     p, W, wide = c.pad, width, width >= 700
-    y = c.header("WAR PARADIGM · OVERVIEW", f"war report --user {USER}", f"synced {m['today']} · GitHub Actions")
-    stats = [("contributions · 12m", f"{m['contributions']:,}", "every push, PR and review"),
-             ("commits · 12m", f"{m['commits']:,}", "public and private"),
-             ("pull requests · 12m", f"{m['prs']}", "opened"),
-             ("public repos", f"{m['repos']}", f"{m['stars']} stars"),
-             ("current streak", f"{m['streak']}d", f"best {m['longest']} days"),
-             ("weekly peak", f"{max(m['weeks'])}", "contributions, last 26 weeks")]
-    hero = ("on GitHub since", f"{m['since']:%b %Y}", f"{m['age_y']} years, {m['age_m']} months · respect the elders")
+    y = c.header(T["overview"], f"war report --user {USER}", T["synced_gh"].format(d=m["today"]))
+    stats = [(T["contrib"], f"{m['contributions']:,}", T["contrib_sub"]),
+             (T["commits"], f"{m['commits']:,}", T["commits_sub"]),
+             (T["prs"], f"{m['prs']}", T["prs_sub"]),
+             (T["repos"], f"{m['repos']}", T["stars"].format(n=m["stars"])),
+             (T["streak"], f"{m['streak']}d", T["streak_sub"].format(n=m["longest"])),
+             (T["peak"], f"{max(m['weeks'])}", T["peak_sub"])]
+    hero = (T["since"], mon(m["since"], lang), T["since_sub"].format(y=m["age_y"], m=m["age_m"]))
     gap = 12
     if wide:
         hw, hh = 300, 2 * 104 + gap
@@ -270,22 +329,23 @@ def overview(m, width, theme):
 
     recent = m["last_active"] and (m["today"] - m["last_active"]).days <= 7
     color, word = ("accent", "PASS") if recent else ("warn", "WARN")
-    last = f"{m['last_active']:%b %d}" if m["last_active"] else "never"
+    last = mon(m["last_active"], lang, day=True) if m["last_active"] else T["never"]
     c.group()
     c.panel(p, y, W - 2 * p, 44, 12)
     c.o.append(f'<rect x="{p + 12}" y="{y + 12}" width="60" height="20" rx="6" fill="{c.th[color]}"/>')
     c.text(p + 42, y + 27, word, 12, "on_accent", MONO, 700, "middle")
     c.o.append(f'<circle cx="{p + 90}" cy="{y + 22}" r="4" fill="{c.th[color]}" class="pulse"/>')
-    msg = f"activity gate · last push {last}" + (" · test the tester, not just the code" if wide else "")
+    msg = T["gate"].format(d=last) + (T["gate_tail"] if wide else "")
     c.text(p + 104, y + 27, msg, 13, "soft", MONO)
     c.end()
     return c.svg(int(y + 44 + p * 0.8))
 
 
-def activity(m, width, theme):
-    c = Card(width, theme, f"Weekly contributions for the last 26 weeks and languages in public repos of {USER}")
+def activity(m, width, theme, lang):
+    T = TEXT[lang]
+    c = Card(width, theme, T["a_activity"].format(u=USER), lang)
     p, W, wide = c.pad, width, width >= 700
-    y = c.header("WAR PARADIGM · ACTIVITY", "war activity --weeks 26", f"synced {m['today']}")
+    y = c.header(T["activity"], "war activity --weeks 26", T["synced"].format(d=m["today"]))
     gap = 12
     pw = (W - 2 * p - gap) / 2 if wide else W - 2 * p
     ph = 170
@@ -293,9 +353,9 @@ def activity(m, width, theme):
     # barras semanales
     c.group()
     c.panel(p, y, pw, ph)
-    c.text(p + 18, y + 28, "runs per week", 12, "muted", MONO, 500)
+    c.text(p + 18, y + 28, T["runs"], 12, "muted", MONO, 500)
     peak = max(m["weeks"]) or 1
-    c.text(p + pw - 18, y + 28, f"peak {peak}", 12, "soft", MONO, anchor="end")
+    c.text(p + pw - 18, y + 28, T["peak_n"].format(n=peak), 12, "soft", MONO, anchor="end")
     n, bx, bh = len(m["weeks"]), p + 18, ph - 70
     bw = (pw - 36) / n
     for i, v in enumerate(m["weeks"]):
@@ -303,15 +363,15 @@ def activity(m, width, theme):
         col = c.th["line"] if v == 0 else c.th["accent"]
         c.o.append(f'<rect x="{bx + i * bw:.1f}" y="{y + ph - 22 - h:.1f}" width="{bw - 3:.1f}" height="{h:.1f}" '
                    f'rx="2.5" fill="{col}" class="bar" style="animation-delay:{300 + i * 25}ms"/>')
-    c.text(p + 18, y + ph - 6, "26 weeks ago", 10, "muted", MONO)
-    c.text(p + pw - 18, y + ph - 6, "this week", 10, "muted", MONO, anchor="end")
+    c.text(p + 18, y + ph - 6, T["ago"], 10, "muted", MONO)
+    c.text(p + pw - 18, y + ph - 6, T["this_week"], 10, "muted", MONO, anchor="end")
     c.end()
 
     # lenguajes
     lx, ly = (p + pw + gap, y) if wide else (p, y + ph + gap)
     c.group()
     c.panel(lx, ly, pw, ph)
-    c.text(lx + 18, ly + 28, "languages · code in public repos", 12, "muted", MONO, 500)
+    c.text(lx + 18, ly + 28, T["langs"], 12, "muted", MONO, 500)
     bx, bw_total = lx + 18, pw - 36
     c.o.append(f'<g class="fill" style="animation-delay:500ms">')
     for i, (name, share) in enumerate(m["langs"]):
@@ -324,7 +384,7 @@ def activity(m, width, theme):
         col, row = i % 2, i // 2
         x, yy = lx + 18 + col * (pw - 36) / 2, ly + 92 + row * 24
         c.o.append(f'<rect x="{x:.1f}" y="{yy - 10}" width="10" height="10" rx="3" fill="{c.th["langs"][i % 6]}"/>')
-        c.text(x + 18, yy, name, 13, "text", SANS, 500)
+        c.text(x + 18, yy, T["other"] if name == "Other" else name, 13, "text", SANS, 500)
         c.text(x + (pw - 36) / 2 - 14, yy, f"{share * 100:.0f}%", 13, "soft", MONO, anchor="end", cls="num")
     c.end()
     y = (y + ph) if wide else (ly + ph)
@@ -342,10 +402,11 @@ def wrap(text, n):
     return lines + ([cur] if cur else [])
 
 
-def focus(m, width, theme):
-    c = Card(width, theme, f"Focus map for {USER}: testing topics, science projects and courses")
+def focus(m, width, theme, lang):
+    T = TEXT[lang]
+    c = Card(width, theme, T["a_focus"].format(u=USER), lang)
     p, W, wide = c.pad, width, width >= 700
-    y = c.header("WAR PARADIGM · FOCUS", f"war focus --user {USER}", f"synced {m['today']}")
+    y = c.header(T["focus"], f"war focus --user {USER}", T["synced"].format(d=m["today"]))
     gap = 12
     cw = (W - 2 * p - 2 * gap) / 3 if wide else W - 2 * p
     data, repos = m["focus"], m["repo_by_name"]
@@ -370,8 +431,8 @@ def focus(m, width, theme):
                 continue
             c.text(x + 18, yy, item["repo"], 14, "accent", MONO, 600)
             pushed = datetime.fromisoformat(r["pushedAt"].replace("Z", "+00:00"))
-            c.text(x + cw - 18, yy, f"{pushed:%b %d}", 11, "muted", MONO, anchor="end")
-            lines = wrap(item["label"], int((cw - 36) / 6.6))
+            c.text(x + cw - 18, yy, mon(pushed.date(), lang, day=True), 11, "muted", MONO, anchor="end")
+            lines = wrap(loc(item, "label", lang), int((cw - 36) / 6.6))
             for i, line in enumerate(lines):
                 c.text(x + 18, yy + 19 + i * 17, line, 13, "soft", SANS)
             yy += 19 + 17 * len(lines) + 16
@@ -388,7 +449,7 @@ def focus(m, width, theme):
                 c.o.append(f'<rect x="{x + 18}" y="{yy + 30}" width="{bw:.1f}" height="8" rx="4" fill="{c.th["chip"]}"/>')
                 c.o.append(f'<rect x="{x + 18}" y="{yy + 30}" width="{bw * min(done, total) / total:.1f}" height="8" '
                            f'rx="4" fill="{c.th["accent"]}" class="fill" style="animation-delay:700ms"/>')
-                c.text(x + 18, yy + 56, f"{done}/{total} weeks submitted · {item.get('merged', 0)} merged",
+                c.text(x + 18, yy + 56, T["weeks"].format(d=done, t=total, m=item.get("merged", 0)),
                        12, "muted", MONO)
                 yy += 82
             else:
@@ -396,8 +457,7 @@ def focus(m, width, theme):
                 yy += 46
         return yy - y0 - 14
 
-    lanes = [("testing · what I automate", lane_testing), ("science · what I verify", lane_science),
-             ("learning · what I study", lane_learning)]
+    lanes = [(T["lane_test"], lane_testing), (T["lane_sci"], lane_science), (T["lane_learn"], lane_learning)]
     if wide:
         heights = []
         for i, (title, fn) in enumerate(lanes):
@@ -432,19 +492,21 @@ def focus(m, width, theme):
         y += 14
         c.group()
         c.panel(p, y, W - 2 * p, 44, 12)
-        c.o.append(f'<rect x="{p + 12}" y="{y + 12}" width="60" height="20" rx="6" fill="{c.th["accent"]}"/>')
-        c.text(p + 42, y + 27, "NEXT", 12, "on_accent", MONO, 700, "middle")
-        label = f"{date.fromisoformat(e['date']):%b %d} · {e['label']}"
-        c.text(p + 88, y + 27, label if wide else label.split(" · EPAM")[0], 13, "soft", MONO)
+        bw = 60 if lang == "en" else 74
+        c.o.append(f'<rect x="{p + 12}" y="{y + 12}" width="{bw}" height="20" rx="6" fill="{c.th["accent"]}"/>')
+        c.text(p + 12 + bw / 2, y + 27, T["next"], 12, "on_accent", MONO, 700, "middle")
+        label = f"{mon(date.fromisoformat(e['date']), lang, day=True)} · {loc(e, 'label', lang)}"
+        c.text(p + bw + 28, y + 27, label if wide else label.split(" · EPAM")[0], 13, "soft", MONO)
         c.end()
         y += 44
     return c.svg(int(y + p * 0.9))
 
 
-def oss(m, width, theme):
-    c = Card(width, theme, f"Free and open-source work by {USER}, with the license of each repository")
+def oss(m, width, theme, lang):
+    T = TEXT[lang]
+    c = Card(width, theme, T["a_oss"].format(u=USER), lang)
     p, W, wide = c.pad, width, width >= 700
-    y = c.header("WAR PARADIGM · OPEN SOURCE", "war oss --free --license", f"synced {m['today']}")
+    y = c.header(T["oss"], "war oss --free --license", T["synced"].format(d=m["today"]))
     gap = 12
     items = m["focus"]["open_source"]
     cw = (W - 2 * p - gap * (len(items) - 1)) / len(items) if wide else W - 2 * p
@@ -460,7 +522,7 @@ def oss(m, width, theme):
         c.o.append(f'<rect x="{x + cw - 18 - lw:.1f}" y="{yy + 19}" width="{lw:.1f}" height="21" rx="6" '
                    f'fill="{c.th["chip"]}"/>')
         c.text(x + cw - 18 - lw / 2, yy + 34, lic, 12, "text", MONO, 600, "middle")
-        for j, line in enumerate(wrap(item["label"], int((cw - 36) / 7.2))):
+        for j, line in enumerate(wrap(loc(item, "label", lang), int((cw - 36) / 7.2))):
             c.text(x + 18, yy + 62 + j * 19, line, 14, "soft", SANS)
         c.text(x + 18, yy + ch - 18, f"github.com/{USER}/{item['repo']}", 11, "muted", MONO)
         c.end()
@@ -468,13 +530,48 @@ def oss(m, width, theme):
     return c.svg(int(y + p * 0.9))
 
 
-CARDS = {"overview": overview, "activity": activity, "focus": focus, "oss": oss}
+def oss_item(m, width, theme, lang, item):
+    """Una tarjeta por repo gratis: en el README va envuelta en un enlace al repositorio."""
+    T = TEXT[lang]
+    r = m["repo_by_name"].get(item["repo"], {})
+    lic = (r.get("licenseInfo") or {}).get("spdxId") or "open"
+    label = loc(item, "label", lang)
+    c = Card(width, theme, T["a_item"].format(r=item["repo"], l=label, lic=lic), lang)
+    p, W, wide = c.pad, width, width >= 700
+    h = 112 if wide else 150
+    c.group(0)
+    c.o.append(f'<rect x="{p * 0.5}" y="14" width="5" height="{h - 28}" rx="2.5" fill="{c.th["accent"]}"/>')
+    c.text(p, 46, item["repo"], 20 if wide else 18, "accent", MONO, 600)
+    lw = 7.4 * len(lic) + 16
+    lx = p + 0.602 * (20 if wide else 18) * len(item["repo"]) + 14
+    c.o.append(f'<rect x="{lx:.1f}" y="30" width="{lw:.1f}" height="21" rx="6" fill="{c.th["chip"]}"/>')
+    c.text(lx + lw / 2, 45, lic, 12, "text", MONO, 600, "middle")
+    for j, line in enumerate(wrap(label, 90 if wide else 46)):
+        c.text(p, 76 + j * 20, line, 15, "soft", SANS)
+    c.text(p, h - 18 if not wide else h - 14, f"github.com/{USER}/{item['repo']}", 12, "muted", MONO) if not wide else None
+    if wide:
+        c.text(W - p, 46, T["open"], 13, "accent", MONO, 600, "end")
+        c.text(W - p, 76, f"github.com/{USER}/{item['repo']}", 12, "muted", MONO, anchor="end")
+    else:
+        c.text(W - p, h - 18, T["open"], 13, "accent", MONO, 600, "end")
+    c.end()
+    return c.svg(h)
+
+
+CARDS = {"overview": overview, "activity": activity, "focus": focus}
 
 if __name__ == "__main__":
     m = collect()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for name, fn in CARDS.items():
-        for size, width in WIDTHS.items():
-            for theme in THEMES:
-                (OUT_DIR / f"{name}-{size}-{theme}.svg").write_text(fn(m, width, theme))
-    print(f"wrote {len(CARDS) * len(WIDTHS) * len(THEMES)} cards to {OUT_DIR}")
+    for old in OUT_DIR.glob("*.svg"):
+        old.unlink()
+    for size, width in WIDTHS.items():
+        for theme in THEMES:
+            for lang in LANGS:
+                suffix = "" if lang == "en" else f"-{lang}"
+                for name, fn in CARDS.items():
+                    (OUT_DIR / f"{name}-{size}-{theme}{suffix}.svg").write_text(fn(m, width, theme, lang))
+                for item in m["focus"]["open_source"]:
+                    (OUT_DIR / f"oss-{item['repo']}-{size}-{theme}{suffix}.svg").write_text(
+                        oss_item(m, width, theme, lang, item))
+    print(f"wrote {len(list(OUT_DIR.glob('*.svg')))} cards to {OUT_DIR}")

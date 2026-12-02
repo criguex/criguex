@@ -2,15 +2,18 @@
   "science": [
     {
       "repo": "scientific-qa-evidence",
-      "label": "Lean 4 proofs for Navier–Stokes, rebuilt and mutation-tested"
+      "label": "Lean 4 proofs for Navier–Stokes, rebuilt and mutation-tested",
+      "label_es": "Pruebas de Lean 4 para Navier–Stokes, reconstruidas y con mutantes"
     },
     {
       "repo": "predictor-debugger",
-      "label": "Pre-registered physics checks for a neural fluid model"
+      "label": "Pre-registered physics checks for a neural fluid model",
+      "label_es": "Chequeos físicos preregistrados para un modelo neuronal de fluidos"
     },
     {
       "repo": "war-paradigm",
-      "label": "Break a physical law on purpose, see if the checks notice"
+      "label": "Break a physical law on purpose, see if the checks notice",
+      "label_es": "Rompo una ley física a propósito y veo si las pruebas lo notan"
     }
   ],
   "learning": [
@@ -37,21 +40,25 @@
   "next": [
     {
       "date": "2026-12-05",
-      "label": "Cloud Native Medellín meetup · EPAM, Medellín"
+      "label": "Cloud Native Medellín meetup · EPAM, Medellín",
+      "label_es": "Meetup Cloud Native Medellín · EPAM, Medellín"
     }
   ],
   "open_source": [
     {
       "repo": "explain-in-3d",
-      "label": "Claude Code skill: explain any process as a navigable 3D world"
+      "label": "Claude Code skill: explain any process as a navigable 3D world",
+      "label_es": "Skill de Claude Code: explica cualquier proceso como un mundo 3D navegable"
     },
     {
       "repo": "war-paradigm",
-      "label": "Test the tester: mutation experiments you can run"
+      "label": "Test the tester: mutation experiments you can run",
+      "label_es": "Prueba al que prueba: experimentos con mutantes que puedes correr"
     },
     {
       "repo": "qa-automation-course",
-      "label": "Free interactive QA automation course (ES)"
+      "label": "Free interactive QA automation course (ES)",
+      "label_es": "Curso interactivo y gratis de automatización QA en español"
     }
   ]
 }

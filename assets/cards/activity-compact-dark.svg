@@ -45,12 +45,12 @@
 <rect x="224.5" y="230.6" width="12.5" height="13.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:600ms"/>
 <rect x="240.0" y="241.0" width="12.5" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:625ms"/>
 <rect x="255.5" y="238.0" width="12.5" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:650ms"/>
-<rect x="271.1" y="190.3" width="12.5" height="53.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:675ms"/>
-<rect x="286.6" y="238.0" width="12.5" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:700ms"/>
+<rect x="271.1" y="187.9" width="12.5" height="56.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:675ms"/>
+<rect x="286.6" y="241.0" width="12.5" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:700ms"/>
 <rect x="302.2" y="238.0" width="12.5" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:725ms"/>
 <rect x="317.7" y="162.3" width="12.5" height="81.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:750ms"/>
-<rect x="333.2" y="237.9" width="12.5" height="6.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:775ms"/>
-<rect x="348.8" y="233.0" width="12.5" height="11.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:800ms"/>
+<rect x="333.2" y="236.7" width="12.5" height="7.3" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:775ms"/>
+<rect x="348.8" y="234.2" width="12.5" height="9.8" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:800ms"/>
 <rect x="364.3" y="236.7" width="12.5" height="7.3" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:825ms"/>
 <rect x="379.8" y="158.6" width="12.5" height="85.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:850ms"/>
 <rect x="395.4" y="153.8" width="12.5" height="90.2" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:875ms"/>
