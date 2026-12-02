@@ -45,17 +45,17 @@
 <rect x="224.5" y="230.6" width="12.5" height="13.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:600ms"/>
 <rect x="240.0" y="241.0" width="12.5" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:625ms"/>
 <rect x="255.5" y="238.0" width="12.5" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:650ms"/>
-<rect x="271.1" y="187.9" width="12.5" height="56.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:675ms"/>
-<rect x="286.6" y="241.0" width="12.5" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:700ms"/>
+<rect x="271.1" y="190.3" width="12.5" height="53.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:675ms"/>
+<rect x="286.6" y="238.0" width="12.5" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:700ms"/>
 <rect x="302.2" y="238.0" width="12.5" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:725ms"/>
 <rect x="317.7" y="162.3" width="12.5" height="81.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:750ms"/>
-<rect x="333.2" y="236.7" width="12.5" height="7.3" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:775ms"/>
-<rect x="348.8" y="234.2" width="12.5" height="9.8" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:800ms"/>
+<rect x="333.2" y="237.9" width="12.5" height="6.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:775ms"/>
+<rect x="348.8" y="233.0" width="12.5" height="11.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:800ms"/>
 <rect x="364.3" y="236.7" width="12.5" height="7.3" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:825ms"/>
 <rect x="379.8" y="158.6" width="12.5" height="85.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:850ms"/>
 <rect x="395.4" y="153.8" width="12.5" height="90.2" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:875ms"/>
 <rect x="410.9" y="203.8" width="12.5" height="40.2" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:900ms"/>
-<rect x="426.5" y="159.9" width="12.5" height="84.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
+<rect x="426.5" y="158.6" width="12.5" height="85.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
 <text x="38.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="start">26 weeks ago</text>
 <text x="442.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="end">this week</text>
 </g>
@@ -64,12 +64,12 @@
 <rect x="20.0" y="278.0" width="440.0" height="170.0" rx="16" fill="url(#hl)"/>
 <text x="38.0" y="306.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#8FA6B0" text-anchor="start">languages · code in public repos</text>
 <g class="fill" style="animation-delay:500ms">
-<rect x="38.0" y="324" width="106.0" height="14" rx="4" fill="#55DFBD"/>
-<rect x="147.0" y="324" width="85.2" height="14" rx="4" fill="#5FD4E6"/>
-<rect x="235.3" y="324" width="77.4" height="14" rx="4" fill="#F2C46D"/>
-<rect x="315.7" y="324" width="54.0" height="14" rx="4" fill="#FB8176"/>
-<rect x="372.7" y="324" width="47.2" height="14" rx="4" fill="#ABC0C8"/>
-<rect x="422.9" y="324" width="16.1" height="14" rx="4" fill="#3E6E86"/>
+<rect x="38.0" y="324" width="105.4" height="14" rx="4" fill="#55DFBD"/>
+<rect x="146.4" y="324" width="84.7" height="14" rx="4" fill="#5FD4E6"/>
+<rect x="234.0" y="324" width="79.5" height="14" rx="4" fill="#F2C46D"/>
+<rect x="316.5" y="324" width="53.7" height="14" rx="4" fill="#FB8176"/>
+<rect x="373.2" y="324" width="46.9" height="14" rx="4" fill="#ABC0C8"/>
+<rect x="423.0" y="324" width="16.0" height="14" rx="4" fill="#3E6E86"/>
 </g>
 <rect x="38.0" y="360" width="10" height="10" rx="3" fill="#55DFBD"/>
 <text x="56.0" y="370.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">TypeScript</text>
