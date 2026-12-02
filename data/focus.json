@@ -1,0 +1,57 @@
+{
+  "science": [
+    {
+      "repo": "scientific-qa-evidence",
+      "label": "Lean 4 proofs for Navier–Stokes, rebuilt and mutation-tested"
+    },
+    {
+      "repo": "predictor-debugger",
+      "label": "Pre-registered physics checks for a neural fluid model"
+    },
+    {
+      "repo": "war-paradigm",
+      "label": "Break a physical law on purpose, see if the checks notice"
+    }
+  ],
+  "learning": [
+    {
+      "name": "Kubernetes: De Cero a Capitán",
+      "org": "Cloud Native Medellín · CNCF",
+      "progress": {
+        "repo": "edwinbermudez91/Fundamentos-Kubernetes",
+        "title_prefix": "Solución retos semana",
+        "total": 7
+      }
+    },
+    {
+      "name": "Claude Code in action",
+      "org": "Anthropic Academy",
+      "done": "2026-09"
+    },
+    {
+      "name": "Claude Code 101",
+      "org": "Anthropic Academy",
+      "done": "2026-09"
+    }
+  ],
+  "next": [
+    {
+      "date": "2026-12-05",
+      "label": "Cloud Native Medellín meetup · EPAM, Medellín"
+    }
+  ],
+  "open_source": [
+    {
+      "repo": "explain-in-3d",
+      "label": "Claude Code skill: explain any process as a navigable 3D world"
+    },
+    {
+      "repo": "war-paradigm",
+      "label": "Test the tester: mutation experiments you can run"
+    },
+    {
+      "repo": "qa-automation-course",
+      "label": "Free interactive QA automation course (ES)"
+    }
+  ]
+}

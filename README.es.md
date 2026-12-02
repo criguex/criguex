@@ -14,6 +14,43 @@
 
 Me aseguro de que el software haga lo que promete. Construyo revisiones automáticas que usan una aplicación como lo haría una persona y levantan la mano apenas algo se rompe, y las conecto al pipeline para que corran con cada cambio. Últimamente también reviso la IA: pruebo lo que construye y cómo se califica, y rompo cosas a propósito para demostrar que las revisiones de verdad lo notan.
 
+## De un vistazo
+
+<sub>Se actualiza todos los días con una GitHub Action a partir de mis datos públicos de GitHub.</sub>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/overview-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/overview-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/overview-wide-dark.svg">
+  <img src="assets/cards/overview-wide-light.svg" alt="Resumen: en GitHub desde abril de 2020, contribuciones, commits, pull requests, repos y racha, actualizado a diario" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/activity-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/activity-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-wide-dark.svg">
+  <img src="assets/cards/activity-wide-light.svg" alt="Actividad: contribuciones por semana de las últimas 26 semanas y lenguajes en los repos públicos" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/focus-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/focus-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/focus-wide-dark.svg">
+  <img src="assets/cards/focus-wide-light.svg" alt="Foco: temas de pruebas, proyectos científicos y cursos en curso" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/oss-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-wide-dark.svg">
+  <img src="assets/cards/oss-wide-light.svg" alt="Trabajo gratis y de código abierto, con la licencia de cada repositorio" width="100%">
+</picture>
+
+<p align="center">
+  <img src="assets/so-era-badge.svg" alt="Insignia de sobreviviente de la era Stack Overflow" width="200"/>
+  <br/><sub>Autootorgada por sobrevivir a la era de Stack Overflow. Sin relación con Stack Overflow ni avalada por ellos.</sub>
+</p>
+
 ## Empieza aquí
 
 | Proyecto | Enfoque |

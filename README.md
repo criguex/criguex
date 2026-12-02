@@ -14,6 +14,43 @@
 
 I make sure software does what it promises. I build automated checks that use an app the way a person would and raise a flag the moment something breaks, and I wire them into the pipeline so they run on every change. Lately I also check AI: I test what it builds and how it is graded, and I break things on purpose to prove the checks really notice.
 
+## At a glance
+
+<sub>Refreshed every day by a GitHub Action from my public GitHub data.</sub>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/overview-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/overview-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/overview-wide-dark.svg">
+  <img src="assets/cards/overview-wide-light.svg" alt="Overview: on GitHub since April 2020, contributions, commits, pull requests, repos and streak, refreshed daily" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/activity-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/activity-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/activity-wide-dark.svg">
+  <img src="assets/cards/activity-wide-light.svg" alt="Activity: contributions per week for the last 26 weeks and languages in public repos" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/focus-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/focus-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/focus-wide-dark.svg">
+  <img src="assets/cards/focus-wide-light.svg" alt="Focus: testing topics, science projects and courses in progress" width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/cards/oss-compact-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/cards/oss-compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/oss-wide-dark.svg">
+  <img src="assets/cards/oss-wide-light.svg" alt="Free and open-source work with the license of each repository" width="100%">
+</picture>
+
+<p align="center">
+  <img src="assets/so-era-badge.svg" alt="Stack Overflow era survivor badge" width="200"/>
+  <br/><sub>Self-awarded for surviving the Stack Overflow era. Not affiliated with or endorsed by Stack Overflow.</sub>
+</p>
+
 ## Start here
 
 | Project | Focus |
