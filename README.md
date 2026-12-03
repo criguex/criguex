@@ -85,6 +85,7 @@ I make sure software does what it promises. I build automated checks that use an
 
 | Project | Focus |
 |---|---|
+| [riemann-qa-evidence](https://github.com/criguex/riemann-qa-evidence) | A testing method for a 17-million-line formal proof |
 | [scientific-qa-evidence](https://github.com/criguex/scientific-qa-evidence) | Formal-proof reproduction and scientific mutation testing |
 | [predictor-debugger](https://github.com/criguex/predictor-debugger) | Physics checks for neural fluid predictions |
 | [civica-playwright-challenge](https://github.com/criguex/civica-playwright-challenge) | UI automation, accessibility and mutation testing |
@@ -139,7 +140,8 @@ Ordered from most to least important.
 
 | Project | What it shows | Stack |
 |---|---|---|
-| **[scientific-qa-evidence](https://github.com/criguex/scientific-qa-evidence)** | Independent, reproducible QA audit of OpenAI's Lean 4 proofs for Navier–Stokes and Euler: rebuilt from source, rechecked with two independent proof checkers, and mutation-tested on purpose. [Read the site](https://criguex.github.io/scientific-qa-evidence/) | Lean 4 · Python · CI |
+| **[riemann-qa-evidence](https://github.com/criguex/riemann-qa-evidence)** | A software-testing method applied to Alpöge's Lean proof of the Riemann hypothesis, after the Lean community had verified it: every test registered before it ran, planted traps that test the guards, sealed receipts anyone can recompute, my mistakes logged, and the same results explained for a 10-year-old. The contribution is the method and the reproducibility, not a new verdict. [Read the site](https://criguex.github.io/riemann-qa-evidence/) | Lean 4 · Python · CI |
+| **[scientific-qa-evidence](https://github.com/criguex/scientific-qa-evidence)** | The same method on OpenAI's Lean 4 proofs for Navier–Stokes and Euler, which others had also checked: rebuilt from source, rechecked with two other proof checkers, the statement mutated on purpose, and a Lean bridge to Clay's own wording. Reproducible with one command. [Read the site](https://criguex.github.io/scientific-qa-evidence/) | Lean 4 · Python · CI |
 | **[predictor-debugger](https://github.com/criguex/predictor-debugger)** | A pre-registered physics debugger for a neural network that predicts a 3D fluid: thresholds committed before the data, verdicts reproduced on three machines, and failed hypotheses published too | Python · numpy · uv · CI |
 
 ### Teaching
