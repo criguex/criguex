@@ -22,7 +22,7 @@
 <rect x=".5" y=".5" width="999" height="297" rx="21.5" fill="none" stroke="#214456" stroke-opacity=".7"/>
 <g class="r" style="animation-delay:0ms">
 <text x="36.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#8FA6B0" text-anchor="start" letter-spacing="3">WAR PARADIGM · ACTIVIDAD</text>
-<text x="964.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#8FA6B0" text-anchor="end">actualizado 2026-12-02</text>
+<text x="964.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#8FA6B0" text-anchor="end">actualizado 2026-12-04</text>
 <text x="36.0" y="74.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="500" fill="#55DFBD" text-anchor="start">$ war activity --weeks 26</text>
 <rect x="301.9" y="60" width="9" height="17" rx="1.5" fill="#55DFBD" class="caret"/>
 </g>
@@ -30,7 +30,7 @@
 <rect x="36.0" y="96.0" width="458.0" height="170.0" rx="16" fill="#0D2638" stroke="#214456" stroke-opacity=".9"/>
 <rect x="36.0" y="96.0" width="458.0" height="170.0" rx="16" fill="url(#hl)"/>
 <text x="54.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#8FA6B0" text-anchor="start">corridas por semana</text>
-<text x="476.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#ABC0C8" text-anchor="end">pico 82</text>
+<text x="476.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#ABC0C8" text-anchor="end">pico 259</text>
 <rect x="54.0" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:300ms"/>
 <rect x="70.2" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:325ms"/>
 <rect x="86.5" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:350ms"/>
@@ -39,24 +39,24 @@
 <rect x="135.2" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:425ms"/>
 <rect x="151.4" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:450ms"/>
 <rect x="167.6" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:475ms"/>
-<rect x="183.8" y="144.0" width="13.2" height="100.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:500ms"/>
-<rect x="200.1" y="179.4" width="13.2" height="64.6" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:525ms"/>
+<rect x="183.8" y="212.3" width="13.2" height="31.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:500ms"/>
+<rect x="200.1" y="223.5" width="13.2" height="20.5" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:525ms"/>
 <rect x="216.3" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:550ms"/>
-<rect x="232.5" y="203.8" width="13.2" height="40.2" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:575ms"/>
-<rect x="248.8" y="230.6" width="13.2" height="13.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:600ms"/>
+<rect x="232.5" y="231.3" width="13.2" height="12.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:575ms"/>
+<rect x="248.8" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:600ms"/>
 <rect x="265.0" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#214456" class="bar" style="animation-delay:625ms"/>
 <rect x="281.2" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:650ms"/>
-<rect x="297.5" y="190.3" width="13.2" height="53.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:675ms"/>
+<rect x="297.5" y="227.0" width="13.2" height="17.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:675ms"/>
 <rect x="313.7" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:700ms"/>
 <rect x="329.9" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:725ms"/>
-<rect x="346.2" y="162.3" width="13.2" height="81.7" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:750ms"/>
-<rect x="362.4" y="237.9" width="13.2" height="6.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:775ms"/>
-<rect x="378.6" y="233.0" width="13.2" height="11.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:800ms"/>
-<rect x="394.8" y="236.7" width="13.2" height="7.3" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:825ms"/>
-<rect x="411.1" y="158.6" width="13.2" height="85.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:850ms"/>
-<rect x="427.3" y="153.8" width="13.2" height="90.2" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:875ms"/>
-<rect x="443.5" y="203.8" width="13.2" height="40.2" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:900ms"/>
-<rect x="459.8" y="157.4" width="13.2" height="86.6" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
+<rect x="346.2" y="218.1" width="13.2" height="25.9" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:750ms"/>
+<rect x="362.4" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:775ms"/>
+<rect x="378.6" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:800ms"/>
+<rect x="394.8" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:825ms"/>
+<rect x="411.1" y="217.0" width="13.2" height="27.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:850ms"/>
+<rect x="427.3" y="215.4" width="13.2" height="28.6" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:875ms"/>
+<rect x="443.5" y="230.9" width="13.2" height="13.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:900ms"/>
+<rect x="459.8" y="144.0" width="13.2" height="100.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
 <text x="54.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="start">hace 26 semanas</text>
 <text x="476.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="end">esta semana</text>
 </g>
@@ -65,30 +65,30 @@
 <rect x="506.0" y="96.0" width="458.0" height="170.0" rx="16" fill="url(#hl)"/>
 <text x="524.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#8FA6B0" text-anchor="start">lenguajes · código en repos públicos</text>
 <g class="fill" style="animation-delay:500ms">
-<rect x="524.0" y="142" width="110.2" height="14" rx="4" fill="#55DFBD"/>
-<rect x="637.2" y="142" width="88.6" height="14" rx="4" fill="#5FD4E6"/>
-<rect x="728.8" y="142" width="83.1" height="14" rx="4" fill="#F2C46D"/>
-<rect x="814.9" y="142" width="56.2" height="14" rx="4" fill="#FB8176"/>
-<rect x="874.1" y="142" width="49.1" height="14" rx="4" fill="#ABC0C8"/>
-<rect x="926.2" y="142" width="16.8" height="14" rx="4" fill="#3E6E86"/>
+<rect x="524.0" y="142" width="118.4" height="14" rx="4" fill="#55DFBD"/>
+<rect x="645.4" y="142" width="70.0" height="14" rx="4" fill="#5FD4E6"/>
+<rect x="718.4" y="142" width="56.1" height="14" rx="4" fill="#F2C46D"/>
+<rect x="777.5" y="142" width="51.1" height="14" rx="4" fill="#FB8176"/>
+<rect x="831.7" y="142" width="50.3" height="14" rx="4" fill="#ABC0C8"/>
+<rect x="885.0" y="142" width="58.0" height="14" rx="4" fill="#3E6E86"/>
 </g>
 <rect x="524.0" y="178" width="10" height="10" rx="3" fill="#55DFBD"/>
-<text x="542.0" y="188.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">TypeScript</text>
-<text x="721.0" y="188.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">27%</text>
+<text x="542.0" y="188.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">Python</text>
+<text x="721.0" y="188.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">29%</text>
 <rect x="735.0" y="178" width="10" height="10" rx="3" fill="#5FD4E6"/>
-<text x="753.0" y="188.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">Swift</text>
-<text x="932.0" y="188.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">22%</text>
+<text x="753.0" y="188.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">TypeScript</text>
+<text x="932.0" y="188.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">17%</text>
 <rect x="524.0" y="202" width="10" height="10" rx="3" fill="#F2C46D"/>
-<text x="542.0" y="212.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">Python</text>
-<text x="721.0" y="212.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">20%</text>
+<text x="542.0" y="212.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">Swift</text>
+<text x="721.0" y="212.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">14%</text>
 <rect x="735.0" y="202" width="10" height="10" rx="3" fill="#FB8176"/>
 <text x="753.0" y="212.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">Shell</text>
-<text x="932.0" y="212.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">14%</text>
+<text x="932.0" y="212.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">13%</text>
 <rect x="524.0" y="226" width="10" height="10" rx="3" fill="#ABC0C8"/>
 <text x="542.0" y="236.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">JavaScript</text>
-<text x="721.0" y="236.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">12%</text>
+<text x="721.0" y="236.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">13%</text>
 <rect x="735.0" y="226" width="10" height="10" rx="3" fill="#3E6E86"/>
 <text x="753.0" y="236.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">Otros</text>
-<text x="932.0" y="236.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">5%</text>
+<text x="932.0" y="236.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">14%</text>
 </g>
 </svg>
