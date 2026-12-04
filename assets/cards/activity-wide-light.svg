@@ -30,7 +30,7 @@
 <rect x="36.0" y="96.0" width="458.0" height="170.0" rx="16" fill="#FFFFFF" stroke="#D5E1E4" stroke-opacity=".9"/>
 <rect x="36.0" y="96.0" width="458.0" height="170.0" rx="16" fill="url(#hl)"/>
 <text x="54.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#5B7280" text-anchor="start">runs per week</text>
-<text x="476.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#3E5563" text-anchor="end">peak 259</text>
+<text x="476.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#3E5563" text-anchor="end">peak 260</text>
 <rect x="54.0" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:300ms"/>
 <rect x="70.2" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#D5E1E4" class="bar" style="animation-delay:325ms"/>
 <rect x="86.5" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#D5E1E4" class="bar" style="animation-delay:350ms"/>
@@ -39,22 +39,22 @@
 <rect x="135.2" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#D5E1E4" class="bar" style="animation-delay:425ms"/>
 <rect x="151.4" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#D5E1E4" class="bar" style="animation-delay:450ms"/>
 <rect x="167.6" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:475ms"/>
-<rect x="183.8" y="212.3" width="13.2" height="31.7" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:500ms"/>
-<rect x="200.1" y="223.5" width="13.2" height="20.5" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:525ms"/>
+<rect x="183.8" y="212.5" width="13.2" height="31.5" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:500ms"/>
+<rect x="200.1" y="223.6" width="13.2" height="20.4" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:525ms"/>
 <rect x="216.3" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#D5E1E4" class="bar" style="animation-delay:550ms"/>
 <rect x="232.5" y="231.3" width="13.2" height="12.7" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:575ms"/>
 <rect x="248.8" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:600ms"/>
 <rect x="265.0" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#D5E1E4" class="bar" style="animation-delay:625ms"/>
 <rect x="281.2" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:650ms"/>
-<rect x="297.5" y="227.0" width="13.2" height="17.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:675ms"/>
+<rect x="297.5" y="227.1" width="13.2" height="16.9" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:675ms"/>
 <rect x="313.7" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:700ms"/>
 <rect x="329.9" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:725ms"/>
-<rect x="346.2" y="218.1" width="13.2" height="25.9" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:750ms"/>
+<rect x="346.2" y="218.2" width="13.2" height="25.8" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:750ms"/>
 <rect x="362.4" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:775ms"/>
 <rect x="378.6" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:800ms"/>
 <rect x="394.8" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:825ms"/>
-<rect x="411.1" y="217.0" width="13.2" height="27.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:850ms"/>
-<rect x="427.3" y="215.4" width="13.2" height="28.6" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:875ms"/>
+<rect x="411.1" y="217.1" width="13.2" height="26.9" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:850ms"/>
+<rect x="427.3" y="215.5" width="13.2" height="28.5" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:875ms"/>
 <rect x="443.5" y="230.9" width="13.2" height="13.1" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:900ms"/>
 <rect x="459.8" y="144.0" width="13.2" height="100.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:925ms"/>
 <text x="54.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#5B7280" text-anchor="start">26 weeks ago</text>
