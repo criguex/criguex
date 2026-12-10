@@ -64,11 +64,11 @@
 <rect x="20.0" y="278.0" width="440.0" height="170.0" rx="16" fill="url(#hl)"/>
 <text x="38.0" y="306.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#8FA6B0" text-anchor="start">lenguajes · código en repos públicos</text>
 <g class="fill" style="animation-delay:500ms">
-<rect x="38.0" y="324" width="114.8" height="14" rx="4" fill="#55DFBD"/>
-<rect x="155.8" y="324" width="66.3" height="14" rx="4" fill="#5FD4E6"/>
-<rect x="225.1" y="324" width="52.8" height="14" rx="4" fill="#F2C46D"/>
-<rect x="280.9" y="324" width="49.1" height="14" rx="4" fill="#FB8176"/>
-<rect x="333.1" y="324" width="48.1" height="14" rx="4" fill="#ABC0C8"/>
+<rect x="38.0" y="324" width="114.7" height="14" rx="4" fill="#55DFBD"/>
+<rect x="155.7" y="324" width="66.3" height="14" rx="4" fill="#5FD4E6"/>
+<rect x="225.0" y="324" width="52.8" height="14" rx="4" fill="#F2C46D"/>
+<rect x="280.7" y="324" width="49.1" height="14" rx="4" fill="#FB8176"/>
+<rect x="332.9" y="324" width="48.4" height="14" rx="4" fill="#ABC0C8"/>
 <rect x="384.2" y="324" width="54.8" height="14" rx="4" fill="#3E6E86"/>
 </g>
 <rect x="38.0" y="360" width="10" height="10" rx="3" fill="#55DFBD"/>
