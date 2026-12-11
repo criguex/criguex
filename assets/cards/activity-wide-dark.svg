@@ -22,7 +22,7 @@
 <rect x=".5" y=".5" width="999" height="297" rx="21.5" fill="none" stroke="#214456" stroke-opacity=".7"/>
 <g class="r" style="animation-delay:0ms">
 <text x="36.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#8FA6B0" text-anchor="start" letter-spacing="3">WAR PARADIGM · ACTIVITY</text>
-<text x="964.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#8FA6B0" text-anchor="end">synced 2026-12-10</text>
+<text x="964.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#8FA6B0" text-anchor="end">synced 2026-12-11</text>
 <text x="36.0" y="74.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="500" fill="#55DFBD" text-anchor="start">$ war activity --weeks 26</text>
 <rect x="301.9" y="60" width="9" height="17" rx="1.5" fill="#55DFBD" class="caret"/>
 </g>
@@ -56,7 +56,7 @@
 <rect x="411.1" y="216.6" width="13.2" height="27.4" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:850ms"/>
 <rect x="427.3" y="231.4" width="13.2" height="12.6" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:875ms"/>
 <rect x="443.5" y="144.0" width="13.2" height="100.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:900ms"/>
-<rect x="459.8" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
+<rect x="459.8" y="235.5" width="13.2" height="8.5" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
 <text x="54.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="start">26 weeks ago</text>
 <text x="476.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="end">this week</text>
 </g>
@@ -65,16 +65,16 @@
 <rect x="506.0" y="96.0" width="458.0" height="170.0" rx="16" fill="url(#hl)"/>
 <text x="524.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#8FA6B0" text-anchor="start">languages · code in public repos</text>
 <g class="fill" style="animation-delay:500ms">
-<rect x="524.0" y="142" width="119.9" height="14" rx="4" fill="#55DFBD"/>
-<rect x="646.9" y="142" width="69.4" height="14" rx="4" fill="#5FD4E6"/>
-<rect x="719.3" y="142" width="55.3" height="14" rx="4" fill="#F2C46D"/>
-<rect x="777.6" y="142" width="51.4" height="14" rx="4" fill="#FB8176"/>
-<rect x="832.0" y="142" width="50.7" height="14" rx="4" fill="#ABC0C8"/>
-<rect x="885.7" y="142" width="57.3" height="14" rx="4" fill="#3E6E86"/>
+<rect x="524.0" y="142" width="121.6" height="14" rx="4" fill="#55DFBD"/>
+<rect x="648.6" y="142" width="68.7" height="14" rx="4" fill="#5FD4E6"/>
+<rect x="720.2" y="142" width="54.7" height="14" rx="4" fill="#F2C46D"/>
+<rect x="777.9" y="142" width="50.9" height="14" rx="4" fill="#FB8176"/>
+<rect x="831.9" y="142" width="50.5" height="14" rx="4" fill="#ABC0C8"/>
+<rect x="885.3" y="142" width="57.7" height="14" rx="4" fill="#3E6E86"/>
 </g>
 <rect x="524.0" y="178" width="10" height="10" rx="3" fill="#55DFBD"/>
 <text x="542.0" y="188.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">Python</text>
-<text x="721.0" y="188.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">29%</text>
+<text x="721.0" y="188.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">30%</text>
 <rect x="735.0" y="178" width="10" height="10" rx="3" fill="#5FD4E6"/>
 <text x="753.0" y="188.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#F4F7F5" text-anchor="start">TypeScript</text>
 <text x="932.0" y="188.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ABC0C8" text-anchor="end" class="num">17%</text>
