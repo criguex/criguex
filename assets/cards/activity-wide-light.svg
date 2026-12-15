@@ -22,7 +22,7 @@
 <rect x=".5" y=".5" width="999" height="297" rx="21.5" fill="none" stroke="#D5E1E4" stroke-opacity=".7"/>
 <g class="r" style="animation-delay:0ms">
 <text x="36.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#5B7280" text-anchor="start" letter-spacing="3">WAR PARADIGM · ACTIVITY</text>
-<text x="964.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#5B7280" text-anchor="end">synced 2026-12-14</text>
+<text x="964.0" y="44.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#5B7280" text-anchor="end">synced 2026-12-15</text>
 <text x="36.0" y="74.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="500" fill="#0E9F7E" text-anchor="start">$ war activity --weeks 26</text>
 <rect x="301.9" y="60" width="9" height="17" rx="1.5" fill="#0E9F7E" class="caret"/>
 </g>
@@ -56,7 +56,7 @@
 <rect x="411.1" y="231.4" width="13.2" height="12.6" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:850ms"/>
 <rect x="427.3" y="144.0" width="13.2" height="100.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:875ms"/>
 <rect x="443.5" y="232.9" width="13.2" height="11.1" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:900ms"/>
-<rect x="459.8" y="241.0" width="13.2" height="3.0" rx="2.5" fill="#D5E1E4" class="bar" style="animation-delay:925ms"/>
+<rect x="459.8" y="238.0" width="13.2" height="6.0" rx="2.5" fill="#0E9F7E" class="bar" style="animation-delay:925ms"/>
 <text x="54.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#5B7280" text-anchor="start">26 weeks ago</text>
 <text x="476.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#5B7280" text-anchor="end">this week</text>
 </g>

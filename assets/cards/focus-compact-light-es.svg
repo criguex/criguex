@@ -29,7 +29,7 @@
 <rect x="20" y="96" width="440.0" height="184.0" rx="16" fill="#FFFFFF" stroke="#D5E1E4" stroke-opacity=".9"/><rect x="20" y="96" width="440.0" height="184.0" rx="16" fill="url(#hl)"/>
 <text x="38.0" y="124.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#5B7280" text-anchor="start">pruebas · lo que automatizo</text>
 <rect x="38.0" y="145" width="148.0" height="22" rx="11" fill="#E6F2EF"/>
-<text x="112.0" y="160.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">qa-automation  ×10</text>
+<text x="112.0" y="160.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">qa-automation  ×11</text>
 <rect x="193.0" y="145" width="120.0" height="22" rx="11" fill="#E6F2EF"/>
 <text x="253.0" y="160.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">playwright  ×9</text>
 <rect x="320.0" y="145" width="78.0" height="22" rx="11" fill="#E6F2EF"/>
@@ -39,15 +39,15 @@
 <rect x="200.0" y="175" width="148.0" height="22" rx="11" fill="#E6F2EF"/>
 <text x="274.0" y="190.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">llm-evaluation  ×5</text>
 <rect x="38.0" y="205" width="162.0" height="22" rx="11" fill="#E6F2EF"/>
-<text x="119.0" y="220.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">mutation-testing  ×4</text>
+<text x="119.0" y="220.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">mutation-testing  ×5</text>
 <rect x="207.0" y="205" width="169.0" height="22" rx="11" fill="#E6F2EF"/>
 <text x="291.5" y="220.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">page-object-model  ×3</text>
-<rect x="38.0" y="235" width="127.0" height="22" rx="11" fill="#E6F2EF"/>
-<text x="101.5" y="250.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">api-testing  ×2</text>
-<rect x="172.0" y="235" width="71.0" height="22" rx="11" fill="#E6F2EF"/>
-<text x="207.5" y="250.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">bdd  ×2</text>
-<rect x="250.0" y="235" width="106.0" height="22" rx="11" fill="#E6F2EF"/>
-<text x="303.0" y="250.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">cucumber  ×2</text>
+<rect x="38.0" y="235" width="162.0" height="22" rx="11" fill="#E6F2EF"/>
+<text x="119.0" y="250.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">software-testing  ×3</text>
+<rect x="207.0" y="235" width="127.0" height="22" rx="11" fill="#E6F2EF"/>
+<text x="270.5" y="250.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">api-testing  ×2</text>
+<rect x="341.0" y="235" width="71.0" height="22" rx="11" fill="#E6F2EF"/>
+<text x="376.5" y="250.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#071B2B" text-anchor="middle">bdd  ×2</text>
 </g>
 <g class="r" style="animation-delay:140ms">
 <rect x="20" y="292" width="440.0" height="259.0" rx="16" fill="#FFFFFF" stroke="#D5E1E4" stroke-opacity=".9"/><rect x="20" y="292" width="440.0" height="259.0" rx="16" fill="url(#hl)"/>
