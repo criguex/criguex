@@ -55,7 +55,7 @@
 <rect x="379.8" y="144.0" width="12.5" height="100.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:850ms"/>
 <rect x="395.4" y="232.9" width="12.5" height="11.1" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:875ms"/>
 <rect x="410.9" y="224.0" width="12.5" height="20.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:900ms"/>
-<rect x="426.5" y="235.1" width="12.5" height="8.9" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
+<rect x="426.5" y="221.0" width="12.5" height="23.0" rx="2.5" fill="#55DFBD" class="bar" style="animation-delay:925ms"/>
 <text x="38.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="start">26 weeks ago</text>
 <text x="442.0" y="260.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="400" fill="#8FA6B0" text-anchor="end">this week</text>
 </g>
